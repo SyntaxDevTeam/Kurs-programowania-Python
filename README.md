@@ -4,12 +4,12 @@
 
 Polskojęzyczny kurs dla początkujących: podstawy, praktyczne programowanie obiektowe i aplikacje z bazami danych oraz API. Każda lekcja zawiera wyjaśnienia, ćwiczenia i rozwiązania, a materiały projektowe są udostępniane jako archiwa ZIP.
 
-**Status na 24 grudnia 2026 r.:** 14 z zaplanowanych 27 lekcji gotowych; lekcje 15–27 pozostają do opracowania. Plan: [PLAN_KURSU.md](PLAN_KURSU.md).
+**Status na 24 grudnia 2026 r.:** 16 z zaplanowanych 27 lekcji gotowych; lekcje 17–27 pozostają do opracowania. Plan: [PLAN_KURSU.md](PLAN_KURSU.md).
 
 | Poziom | Nazwa | Zakres | Status |
 |---|---|---|---|
 | I | Python od zera | 1–10 | 10/10 |
-| II | Python w praktyce | 11–17 | 4/7 |
+| II | Python w praktyce | 11–17 | 6/7 |
 | III | Python bez ograniczeń | 18–27 | 0/10 |
 
 ## Lekcje
@@ -29,6 +29,9 @@ Polskojęzyczny kurs dla początkujących: podstawy, praktyczne programowanie ob
 - [Lekcja 3 (13) — Enkapsulacja i @property](lekcje/13_ENKAPSULACJA_I_PROPERTY.md) · [materiały ZIP](projekty/13_materialy.zip)
 - [Lekcja 4 (14) — Dziedziczenie i polimorfizm](lekcje/14_DZIEDZICZENIE_I_POLIMORFIZM.md) · [materiały ZIP](projekty/14_materialy.zip)
 
+- [Lekcja 5 (15) — Dataclass i modele danych](lekcje/15_DATACLASS_I_MODELE_DANYCH.md) · [materiały ZIP](projekty/15_materialy.zip)
+- [Lekcja 6 (16) — Przetwarzanie danych, iteratory i generatory](lekcje/16_PRZETWARZANIE_DANYCH_I_GENERATORY.md) · [materiały ZIP](projekty/16_materialy.zip)
+
 ## Egzaminy i materiały uzupełniające
 
 - [Egzamin poziomu I](egzaminy/POZIOM_I_EGZAMIN.md) · [Rozwiązania](egzaminy/POZIOM_I_ROZWIAZANIA.md) · [Kompletny ZIP](egzaminy/POZIOM_I_KOMPLET.zip)
@@ -47,4 +50,4 @@ Czytaj teorię, uruchamiaj samodzielne przykłady i rozwiązuj zadania **bez uru
 
 ## Stan importu
 
-Lekcje 1–14 importowano z oryginalnych materiałów przygotowanych wcześniej. Zachowano ich treść i osobne paczki projektów, zmieniając nazwy plików repozytorium. Scenariusze lektorskie nie zostały jeszcze przygotowane. Materiały 15–27 nie są oznaczone jako ukończone.
+Lekcje 1–14 importowano z oryginalnych materiałów przygotowanych wcześniej. Zachowano ich treść i osobne paczki projektów, zmieniając nazwy plików repozytorium. Scenariusze lektorskie nie zostały jeszcze przygotowane. Lekcje 15–16 opracowano i zweryfikowano wraz z kodem przykładów, rozwiązaniami i testami projektów. Materiały 17–27 są nadal planowane.

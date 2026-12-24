@@ -1,6 +1,6 @@
 # Plan kursu Python — SyntaxDevTeam
 
-**Plan roboczy:** 27 lekcji, trzy poziomy. **Aktualnie ukończone i zaimportowane: 1–14**; 15–27 są zaplanowane, ale nie są jeszcze gotowe.
+**Plan roboczy:** 27 lekcji, trzy poziomy. **Aktualnie ukończone: 1–16**; 17–27 są zaplanowane, ale nie są jeszcze gotowe.
 
 ## Poziom I — Python od zera (1–10)
 
@@ -23,8 +23,8 @@
 - **12** — Klasy i obiekty. **Gotowe.**
 - **13** — Enkapsulacja i @property. **Gotowe.**
 - **14** — Dziedziczenie i polimorfizm. **Gotowe.**
-- **15** — `dataclass`, modelowanie i upraszczanie klas. *Do napisania.*
-- **16** — Przetwarzanie danych, iteratory, generatory, wyrażenia składane i kolekcje. *Do napisania.*
+- **15** — `dataclass`, modelowanie i upraszczanie klas. **Gotowe.**
+- **16** — Przetwarzanie danych, iteratory, generatory, wyrażenia składane i kolekcje. **Gotowe.**
 - **17** — Projekt końcowy poziomu II: aplikacja obiektowa z zapisem i testami. *Do napisania.*
 
 **Egzamin II:** po lekcji 17.
