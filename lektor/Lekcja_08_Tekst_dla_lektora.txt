@@ -1,0 +1,19 @@
+Python od zera. Lekcja ósma. Praca z plikami tekstowymi.
+
+Książka kontaktów z poprzedniej lekcji ma istotne ograniczenie. Gdy zamykasz program, dane przechowywane w pamięci znikają. Dzisiaj nauczysz się zapisywać je na dysku i odczytywać przy następnym uruchomieniu. Zaczniemy od zwykłych plików tekstowych, które możesz otworzyć także w edytorze.
+
+Funkcja open otwiera plik o wskazanej nazwie. Drugim argumentem określamy tryb pracy. Litera r oznacza odczyt. Wymaga istniejącego pliku. Litera w oznacza zapis. Tworzy plik, jeśli go nie ma, ale należy pamiętać, że zastępuje wcześniejszą zawartość istniejącego pliku. Litera a pozwala dopisywać dane na końcu, bez usuwania poprzedniej treści. To ważne rozróżnienie. Jeśli chcesz uzupełnić dziennik zdarzeń, nie używaj bez zastanowienia trybu w.
+
+Najlepiej określać jawnie kodowanie UTF osiem. Dzięki temu polskie znaki będą poprawnie zapisywane i odczytywane niezależnie od ustawień systemu. Korzystaj z konstrukcji with open, w której przypisujesz otwarty plik do zmiennej przy użyciu as. Po wyjściu z bloku with plik zostanie zamknięty. Nie musisz pamiętać o ręcznym close po każdej operacji.
+
+Metoda read pobiera całą pozostałą zawartość jako napis. Readline pobiera jeden wiersz, a readlines zwraca listę wierszy. Możesz też przejść po pliku pętlą, odczytując po jednym wierszu. Pamiętaj, że wiersz zwykle zawiera znak końca linii. Metoda strip usuwa białe znaki na brzegach, a rstrip z odpowiednim argumentem pozwala usunąć tylko określony znak. Nie usuwaj przypadkowo spacji mających znaczenie dla danych.
+
+Metoda write zapisuje tekst. Nie dodaje automatycznie końca linii, dlatego należy dopisać znak nowej linii, jeśli kolejny zapis ma znaleźć się w następnym wierszu. Jeżeli zapisujesz liczbę, najpierw zamień ją na napis lub użyj f-stringa. Gdy podasz względną nazwę pliku, Python poszuka go względem aktualnego katalogu roboczego. Jeżeli plik nie jest znajdowany, sprawdź nie tylko jego nazwę, ale również katalog, z którego uruchomiłeś program.
+
+Bardzo częsty przypadek to pierwsze uruchomienie, gdy plik z danymi jeszcze nie istnieje. Nie jest to powód do traktowania programu jako zepsutego. Możemy rozpocząć od pustej kolekcji. W lekcji zobaczysz, jak uwzględnić brak pliku. Później nauczymy się szczegółowej obsługi wyjątków. Uważaj, aby nie ignorować każdego problemu z dyskiem; brak pliku różni się od braku uprawnień lub uszkodzenia danych.
+
+W projekcie rozbudujemy książkę kontaktów. Ustal prosty format zapisu każdego kontaktu w wierszu, zgodny z opisem lekcji. Podczas startu odczytaj plik i zbuduj słownik, rozdzielając poszczególne pola. Jeśli wiersz jest pusty lub nie ma oczekiwanego formatu, trzeba zdecydować, jak go obsłużyć. Po wprowadzeniu zmian zapisz aktualny stan, pamiętając o właściwym trybie. Jeżeli używasz trybu w, zapisz wszystkie kontakty, a nie tylko ostatni.
+
+Sprawdź efekt na dysku. Dodaj wpis, zamknij program, otwórz plik edytorem i ponownie uruchom aplikację. Czy wpis nadal istnieje? Usuń kontakt, zapisz zmiany i powtórz próbę. Miniprojekt dziennika szkolnego pozwoli przećwiczyć podobne operacje na ocenach. Testuj na pliku przeznaczonym do nauki, nie na jedynej kopii ważnych danych.
+
+Zatrzymaj nagranie i wykonaj zadania. Gdy zrozumiesz różnicę między pamięcią programu a plikiem na dysku, będziesz w stanie tworzyć aplikacje, które pamiętają stan pomiędzy uruchomieniami.

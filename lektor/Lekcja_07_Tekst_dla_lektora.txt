@@ -1,0 +1,19 @@
+Python od zera. Lekcja siódma. Słowniki i krotki.
+
+Lista daje dostęp do danych według pozycji. Czasami jednak wygodniej odczytać informację po nazwie. Wyobraź sobie książkę kontaktów. Pamiętasz imię znajomego, ale nie pamiętasz, pod którym numerem na liście znajduje się jego telefon. Słownik pozwala wyszukiwać wartości według klucza.
+
+Słownik zapisujemy w nawiasach klamrowych. Każda para składa się z klucza, dwukropka i wartości. Na przykład kluczem może być imię, a wartością numer telefonu. Numer telefonu warto przechowywać jako napis, ponieważ to identyfikator, a nie liczba do wykonywania działań. Słownik nie może mieć dwóch osobnych wpisów pod tym samym kluczem. Przypisanie nowej wartości do istniejącego klucza zastąpi wcześniejszą.
+
+Dostęp do wartości przypomina użycie indeksu listy, ale w nawiasie kwadratowym podajemy klucz. Co się stanie, jeśli go nie ma? Zwykły odczyt zgłosi KeyError. Metoda get daje wygodną możliwość podania wartości domyślnej, na przykład komunikatu Brak kontaktu. Operator in sprawdza obecność klucza, a nie dowolnej wartości. Zanim usuniesz wpis za pomocą del albo pop, zastanów się, czy na pewno istnieje.
+
+Przechodząc pętlą for bezpośrednio przez słownik, otrzymasz kolejne klucze. Metoda values udostępnia wartości, keys klucze, a items pary klucz i wartość. Przy items można rozpakować parę do dwóch zmiennych i wypisać całe zestawienie.
+
+Drugą nową strukturą jest krotka, czyli tuple. Podobnie jak lista przechowuje uporządkowane wartości i ma indeksy. Różnica polega na tym, że nie można przypisać nowej wartości do konkretnej pozycji krotki. Krotka dobrze reprezentuje stały zestaw informacji, na przykład współrzędne punktu. Zazwyczaj zapisujemy ją w nawiasach okrągłych. Krotka jednoelementowa wymaga przecinka; same nawiasy wokół liczby nie wystarczą. Z krotki można rozpakować wartości do osobnych zmiennych, jeśli liczba zmiennych odpowiada liczbie elementów. Krotka może zawierać obiekt modyfikowalny, więc nie należy mylić niezmienności jej pozycji z niezmiennością wszystkich danych wewnątrz.
+
+Przećwiczmy połączenie struktur w szkolnym dzienniku. Klucz słownika może reprezentować ucznia, a wartość listę ocen. Gdy dodajesz ocenę danemu uczniowi, odczytujesz właściwą listę i używasz append. Średnią obliczysz dzieląc sumę ocen przez ich liczbę. Pusta lista wymaga szczególnej obsługi, aby nie dzielić przez zero. Zwróć uwagę, że słownik nie narzuca automatycznie takich reguł. To twój program decyduje, jakie dane dopuszcza.
+
+Główny projekt lekcji to książka kontaktów. Przygotuj słownik i menu pozwalające dodawać, wyświetlać, wyszukiwać oraz usuwać wpisy. Rozdziel czynności logicznie. Przy dodawaniu ustal, czy istniejący wpis wolno zastąpić. Przy szukaniu komunikuj brak kontaktu. Przy wyświetlaniu wszystkich danych możesz skorzystać z items. Pętla menu działa do chwili wybrania opcji zakończenia.
+
+Testuj na przykładach: dodaj dwa kontakty, wyszukaj istniejący i nieistniejący, usuń jeden, a potem ponownie wyświetl listę. Spróbuj dodać ten sam klucz ponownie. Czy program zachowuje się zgodnie z twoim założeniem?
+
+Zatrzymaj nagranie i rozwiąż zadania. Przy każdym zastanów się, czy potrzebujesz pozycji, nazwanego klucza czy ustalonego zestawu wartości. Wybór odpowiedniej struktury danych uprości późniejsze operacje. W następnej lekcji zajmiemy się zachowaniem informacji po zamknięciu programu.

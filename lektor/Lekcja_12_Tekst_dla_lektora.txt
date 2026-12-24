@@ -1,0 +1,19 @@
+Python w praktyce. Poziom drugi. Lekcja druga, dwunasta całego kursu. Klasy i obiekty.
+
+Do tej pory modelowaliśmy informacje przy pomocy słowników i list oraz osobnych funkcji. Możemy jednak połączyć dane z zachowaniem, które ich dotyczy. Wyobraź sobie szkolną bibliotekę. Każda książka ma tytuł, autora i informację o dostępności. Może zostać wypożyczona lub zwrócona. Klasa pozwala opisać ten wspólny model, a obiekty reprezentują poszczególne książki.
+
+Klasę definiujemy słowem class, nazwą i dwukropkiem. Jej treść znajduje się w bloku z wcięciem. Klasa nie jest jeszcze pojedynczą książką. Jest definicją tego, co charakteryzuje obiekty danego rodzaju. Wywołując nazwę klasy z potrzebnymi argumentami, tworzymy nową instancję. Dwa wywołania mogą utworzyć dwie książki o różnych tytułach i niezależnym stanie.
+
+W klasie często definiujemy metodę init, otoczoną z każdej strony dwoma znakami podkreślenia. Python wywoła ją podczas inicjalizacji nowej instancji. Pierwszym parametrem metody instancji jest zwyczajowo self. Wskazuje ten konkretny obiekt, na którym pracujemy. Jeśli wewnątrz metody przypiszemy do self kropka tytuł przekazany tytuł, przechowujemy wartość jako atrybut instancji. Sam parametr tytuł byłby tylko lokalną nazwą metody. Dzięki self wartość jest później dostępna przy odczycie obiektu.
+
+Metody przypominają funkcje, ale należą do klasy. Kiedy wywołujesz metodę na obiekcie, Python automatycznie przekazuje ten obiekt jako self. Jeżeli jedna książka zostanie wypożyczona, metoda zmieni stan właśnie tej książki, a nie wszystkich książek w klasie. Napisz dwa obiekty o różnych tytułach. Wywołaj metodę wypożyczenia tylko na jednym i sprawdź oba stany.
+
+Nie myl atrybutów instancji z atrybutami klasy. Atrybut zdefiniowany na poziomie klasy może być wspólny dla instancji. Szczególnej uwagi wymaga lista utworzona na tym poziomie. Jeśli miała być niezależna dla każdego obiektu, umieść tworzenie nowej listy w init. W przeciwnym razie obiekty mogą współdzielić tę samą listę i zmiana w jednym miejscu pojawi się w drugim.
+
+Klasa może kontrolować poprawność danych już podczas inicjalizacji. Pusty tytuł nie jest sensownym tytułem książki. Możemy sprawdzić argument i zgłosić ValueError. Metody także mogą sprawdzać, czy dana czynność ma sens. Nie wypożyczamy drugi raz książki już wypożyczonej. Ustal przewidywalną reakcję na taką próbę i sprawdź ją w testach.
+
+Specjalna metoda str, również otoczona podwójnymi podkreśleniami, pozwala nadać obiektowi czytelną reprezentację tekstową. Gdy print otrzyma książkę, może dzięki temu wyświetlić jej tytuł i autora zamiast domyślnego opisu obiektu. Metoda str powinna zwrócić napis, nie tylko go wypisać.
+
+Projekt główny to mała biblioteka szkolna. Klasa książki przechowuje swój stan. Obiekt biblioteki może posiadać kolekcję książek i wykonywać czynności na kolekcji, na przykład szukać tytułu albo wyświetlać dostępne pozycje. Menu pozostaw jako część komunikacji z użytkownikiem. Sprawdź przypadki dodania kilku książek, wypożyczenia jednej z nich i zwrotu. Spróbuj wypożyczyć tę samą pozycję dwa razy. Upewnij się, że nie zmieniłeś przypadkiem pozostałych obiektów.
+
+Przy pytaniach sprawdzających rysuj osobne prostokąty reprezentujące instancje. Zapisuj w nich atrybuty i ich aktualne wartości. Zastanów się, do którego prostokąta odnosi się self w danym wywołaniu. Programowanie obiektowe przestaje być abstrakcyjne, gdy dokładnie wiesz, który obiekt wykonuje daną czynność.

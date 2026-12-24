@@ -1,0 +1,19 @@
+Python w praktyce. Poziom drugi. Lekcja trzecia, trzynasta całego kursu. Enkapsulacja i właściwości property.
+
+W poprzedniej lekcji stworzyliśmy klasy reprezentujące książki i bibliotekę. Dzisiaj zajmiemy się ważnym pytaniem: co zrobić, aby obiekt przez cały czas pozostawał w poprawnym stanie? Skoro książka ma określone reguły wypożyczania, użytkownik klasy nie powinien móc przypadkowo ich ominąć przez bezpośrednią zmianę dowolnej wartości.
+
+Enkapsulacja polega na łączeniu danych z logiką, która nimi zarządza, oraz udostępnianiu kontrolowanego sposobu korzystania z obiektu. Nie chodzi wyłącznie o ukrywanie danych. Chodzi o to, by obiekt sam odpowiadał za swoje zasady. Wyobraź sobie bankomat: użytkownik korzysta z dostępnych działań, zamiast dowolnie zmieniać stan konta.
+
+W Pythonie pojedynczy znak podkreślenia na początku nazwy atrybutu oznacza umownie element wewnętrzny. Nadal da się go odczytać z zewnątrz, ale jest to wskazówka, by normalnie tego nie robić. Dwa podkreślenia na początku nazwy powodują mechanizm zmiany nazwy, zwany name mangling. Pomaga on ograniczyć przypadkowe konflikty nazw, zwłaszcza w dziedziczeniu. Nie jest jednak zabezpieczeniem przed osobą, która świadomie chce odczytać te dane. Enkapsulacja nie zastępuje kontroli uprawnień.
+
+Właściwość property pozwala połączyć wygodny zapis odczytu atrybutu z wykonaniem metody. Nad metodą umieszczamy dekorator, znak małpy i słowo property. Metoda zwraca wartość wewnętrznego atrybutu. Osoba korzystająca z obiektu odczytuje właściwość bez nawiasów, tak jak zwykłe pole. Można stworzyć właściwość tylko do odczytu, pomijając setter. Próba normalnego przypisania do niej zgłosi błąd.
+
+Setter umożliwia kontrolowanie przypisania. Dekorator składa się z nazwy istniejącej właściwości, kropki i słowa setter. Metoda otrzymuje nową wartość. Sprawdza ją, zanim zapisze do atrybutu wewnętrznego. Jeśli na przykład tytuł zawiera tylko spacje, można zgłosić ValueError. Stosuj tę samą walidację także przy tworzeniu obiektu. Możesz w init przypisać argument do właściwości, aby setter sprawdził go w obu sytuacjach. W samym setterze zapisuj do innego, wewnętrznego atrybutu. Zapis do tej samej właściwości spowodowałby ponowne wywołanie settera, a potem następne, aż do błędu rekurencji.
+
+Nie każda wartość musi mieć setter. Dostępność książki można wyliczać z jej aktualnego stanu i zmieniać tylko przez metody wypożyczenia oraz zwrotu. Wtedy reguły są umieszczone razem z działaniami, którym służą. Przy próbie ponownego wypożyczenia jedna metoda sprawdza aktualny stan, zamiast wymagać od każdego miejsca programu osobnego warunku.
+
+Uważaj także na kolekcje. Jeśli właściwość zwraca bezpośrednio wewnętrzną listę biblioteki, osoba korzystająca z niej może wywołać append lub clear poza zasadami biblioteki. Sam brak settera nie rozwiązuje tego problemu. Możesz udostępnić kopię listy albo krotkę; pamiętaj, że kopia płytka nie kopiuje samych obiektów przechowywanych wewnątrz.
+
+W projekcie przebudujemy bibliotekę szkolną. Plik ksiazka zawiera model oraz zasady zmiany stanu, plik biblioteka zarządza kolekcją, main obsługuje menu, a testy sprawdzają reguły. Przetestuj pusty tytuł, niedozwoloną zmianę oraz ponowne wypożyczenie. Po każdej nieudanej czynności porównaj stan obiektu z tym sprzed operacji.
+
+Zatrzymaj nagranie i rozwiąż zadania. Zamiast pytać, które pola można ukryć, zastanów się, jak umożliwić poprawne korzystanie z obiektu. To właśnie sens enkapsulacji.

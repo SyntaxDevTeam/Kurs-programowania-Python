@@ -1,0 +1,21 @@
+Python od zera. Lekcja dziesiąta. Obsługa błędów i debugowanie.
+
+Dotarliśmy do ostatniej lekcji poziomu pierwszego. Każdy programista popełnia błędy, niezależnie od doświadczenia. Dzisiaj nauczymy się je rozpoznawać, analizować i reagować na sytuacje, które przewidujemy.
+
+Rozróżnijmy trzy rodzaje problemów. Błąd składni oznacza, że Python nie potrafi poprawnie odczytać programu. Może brakować dwukropka, nawiasu albo wcięcia. Błąd wykonania występuje w programie o poprawnej składni, kiedy pewna operacja nie może zostać wykonana. Przykładem jest konwersja słowa kot na int albo dzielenie przez zero. Błąd logiczny jest bardziej podstępny: program działa i nie zgłasza wyjątku, ale zwraca niewłaściwy wynik. Na przykład obliczenie średniej przez dzielenie sumy przez złą liczbę elementów.
+
+Gdy Python zgłasza wyjątek, wyświetla traceback, czyli informację o drodze wykonania prowadzącej do błędu. Zacznij czytanie od końca, od nazwy wyjątku i jego opisu. Następnie odszukaj wskazaną linię we własnym pliku. Nie zawsze oznacza ona pierwotną przyczynę, ale jest dobrym miejscem rozpoczęcia analizy.
+
+Konstrukcja try i except służy do obsługi wyjątków. W bloku try umieszczamy operację, która może się nie powieść, a w except określamy reakcję na konkretny rodzaj wyjątku. Wyobraź sobie pytanie o wiek. Użytkownik może wpisać osiemnaście, lecz może też wpisać słowo. Funkcja int wtedy zgłosi ValueError. Obsługując ten typ wyjątku, możemy wyświetlić zrozumiałe pytanie i ponowić próbę zamiast zakończyć cały program.
+
+Ważne jest to, że gdy wyjątek wystąpi, pozostałe instrukcje w try zostaną pominięte. Python przechodzi do pasującego except. Jeżeli nie ma właściwej obsługi, wyjątek wędruje dalej. Stosuj możliwie mały blok try i konkretne typy wyjątków. Nie używaj bez zastanowienia ogólnego except, ponieważ może ukryć błędy zupełnie niezwiązane z oczekiwaną sytuacją.
+
+Opcjonalny blok else wykona się, jeżeli try zakończy się bez wyjątku. Finally wykona się przy opuszczaniu konstrukcji niezależnie od tego, czy wyjątek został zgłoszony. Nadaje się do sprzątania zasobów. Przy plikach konstrukcja with często już zapewnia ich zamknięcie. Możesz również sam zgłosić wyjątek instrukcją raise, gdy dane naruszają zasady funkcji, na przykład wiek jest liczbą, ale jest ujemny.
+
+Aby poprosić użytkownika ponownie o odpowiedź, połącz obsługę wyjątków z pętlą. Nieprawidłowa odpowiedź powoduje komunikat i kolejny obrót. Prawidłowa pozwala skończyć pętlę. Jeżeli program nie chce się zakończyć, sprawdź, czy break znajduje się w odpowiedniej gałęzi.
+
+Debugowanie to systematyczne poszukiwanie przyczyny. Możesz tymczasowo wypisywać wartości zmiennych za pomocą print, lecz warto również poznać debugger. Ustaw punkt zatrzymania przed podejrzaną instrukcją. Uruchom program w trybie debugowania, sprawdź zmienne i wykonuj kolejne instrukcje pojedynczo. Porównuj stan programu z przewidywaniami, zamiast zmieniać przypadkowe linie kodu.
+
+Projekt główny to odporna na typowe błędy książka kontaktów. Rozróżnij błędny wybór menu, brak pliku przy pierwszym uruchomieniu, uszkodzony JSON oraz problemy zapisu. Poinformuj użytkownika, co się stało, i nie traktuj uszkodzonych danych jak bezpiecznej pustej bazy do nadpisania. W miniprojekcie sprawdzania wieku oddziel konwersję od sprawdzania poprawnego zakresu.
+
+Przećwicz celowo niepoprawne odpowiedzi i poprawną ścieżkę. Zakończ zadaniami oraz egzaminem poziomu pierwszego. Nie oczekuj, że każdy twój program zadziała od razu. Umiejętność sprawdzenia, dlaczego nie działa, jest częścią programowania równie ważną jak napisanie pierwszej instrukcji.

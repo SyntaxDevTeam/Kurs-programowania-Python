@@ -1,0 +1,19 @@
+Python od zera. Lekcja pierwsza. Pierwszy program, zmienne oraz komunikacja z użytkownikiem.
+
+Witaj! Nie musisz wiedzieć nic o programowaniu, żeby zacząć. Komputer potrafi bardzo szybko wykonywać polecenia, ale sam nie domyśli się, czego od niego oczekujesz. Program jest instrukcją, którą zapisujemy w określonym języku. Python będzie naszym sposobem przekazywania tych instrukcji. Otwórz edytor, na przykład Thonny, i przygotuj nowy plik z rozszerzeniem py. Będziemy często uruchamiać niewielkie fragmenty programu. Jeśli coś nie zadziała, jest to naturalna część nauki.
+
+Zacznijmy od funkcji print. Nazwa oznacza wypisanie informacji. W nawiasach podajemy to, co ma zostać wyświetlone. Tekst, na przykład Witaj świecie, umieszczamy w cudzysłowie. Cudzysłowy wyznaczają początek i koniec tekstu, nie pojawią się w wyniku. Dodaj drugie polecenie print. Zauważ, że komputer wykonuje instrukcje po kolei, od góry do dołu. Jeśli zamienisz ich kolejność, kolejność wyświetlanych zdań również się zmieni.
+
+Zmienne pozwalają przechowywać informacje. Wyobraź sobie etykietę z napisem imię, wskazującą na konkretną wartość. Zapisujesz nazwę zmiennej, znak równości i wartość. Ten znak nie oznacza tutaj pytania, czy obie strony są równe. Oznacza przypisanie. Jeżeli następnie przypiszesz zmiennej inne imię, jej aktualna wartość się zmieni. Nazwy wybieraj tak, żeby za kilka dni nadal pamiętać, do czego służą.
+
+Python rozróżnia rodzaje danych. Liczba całkowita to int, liczba zmiennoprzecinkowa to float, tekst to str, a wartość logiczna to bool. Tekst zawierający cyfrę pięć nie jest automatycznie liczbą pięć. Można to sprawdzić funkcją type. Pamiętaj też, że liczby dziesiętne w kodzie zapisujemy z kropką. Komentarz rozpoczynający się znakiem kratki jest notatką dla człowieka i Python nie wykonuje go jako instrukcji.
+
+Czas pozwolić użytkownikowi coś wpisać. Funkcja input wyświetla pytanie i zatrzymuje program do chwili zatwierdzenia odpowiedzi klawiszem Enter. Zwróconą odpowiedź przypisujemy do zmiennej. Zawsze otrzymujemy tekst, nawet kiedy wpisujemy cyfry. Spróbuj przewidzieć, co stanie się po połączeniu tekstu dwa i tekstu trzy znakiem plus. Otrzymamy napis dwadzieścia trzy, a nie liczbę pięć. Dlatego przy obliczeniach zamieniamy odpowiedź na liczbę funkcją int. Jeśli wpiszesz słowo zamiast liczby, konwersja zakończy się błędem. Obsługę takich sytuacji poznamy później.
+
+Do wyświetlania danych wygodnie użyć f-stringa. Przed cudzysłowem umieszczamy literę f, a nazwy zmiennych wewnątrz tekstu zapisujemy w nawiasach klamrowych. Python wstawi ich aktualne wartości. Dzięki temu możesz wyświetlić zdanie z imieniem i obliczonym wynikiem bez ręcznego łączenia wielu napisów.
+
+Program może także podejmować decyzje. Instrukcja if sprawdza warunek, na przykład czy wiek jest większy lub równy osiemnaście. Po warunku umieszczamy dwukropek, a polecenie wykonywane przy prawdziwym warunku zapisujemy z wcięciem. Else oznacza przeciwny przypadek. Wcięcia w Pythonie określają, które instrukcje należą do danego bloku. Używaj konsekwentnie czterech spacji. Dwa znaki równości służą do porównania, pojedynczy do przypisania.
+
+W zadaniu głównym zbudujesz własny prosty kalkulator. Zapytaj o imię i dwie liczby, zamień odpowiedzi liczbowe na liczby całkowite, oblicz sumę i pokaż ją w czytelnym zdaniu zawierającym imię. Najpierw wykonaj każdy krok osobno. Sprawdź wartości pięć i siedem, potem zero i liczbę ujemną. Czy twój program nadal działa? W zadaniu dodatkowym wykorzystaj decyzję warunkową. Zatrzymaj nagranie i rozwiąż zadania z lekcji przed przeczytaniem odpowiedzi.
+
+Na zakończenie odpowiedz sobie: czym różni się tekst od liczby? Dlaczego input wymaga konwersji? Co oznacza znak równości w przypisaniu? Jeśli potrafisz odpowiedzieć, masz już fundamenty. Nie musisz zapamiętać całej składni od razu. Ważniejsze jest to, że rozumiesz, co komputer robi w kolejnych krokach.

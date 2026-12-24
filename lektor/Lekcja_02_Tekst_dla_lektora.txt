@@ -1,0 +1,21 @@
+Python od zera. Lekcja druga. Operatory i instrukcje warunkowe.
+
+Dziś nauczymy program nie tylko liczyć, ale także wybierać różne zachowania. Wyobraź sobie kasę biletową, która powinna ustalić cenę na podstawie wieku klienta. Potrzebuje danych, obliczeń oraz zasad podejmowania decyzji. Zaczniemy od tych elementów oddzielnie, a później połączymy je w jeden program.
+
+Operatory matematyczne to znaki określające działanie. Plus dodaje, minus odejmuje, gwiazdka mnoży, a ukośnik dzieli. Zwykłe dzielenie daje wynik zmiennoprzecinkowy. Dwa ukośniki oznaczają dzielenie z zaokrągleniem w dół. Dla siedem podzielone przez trzy otrzymamy dwa. Operator procentu zwraca resztę z dzielenia, więc siedem modulo trzy daje jeden. Dwie gwiazdki oznaczają potęgowanie. Dwa do potęgi trzeciej to osiem.
+
+Kolejność działań ma znaczenie. W wyrażeniu dwa plus trzy razy cztery, mnożenie zostanie wykonane przed dodawaniem, dlatego otrzymamy czternaście. Jeśli dodawanie umieścimy w nawiasach, wynik wyniesie dwadzieścia. Gdy nie jesteś pewien, użyj nawiasów i zapisz pośredni wynik w zmiennej. Czytelny program jest ważniejszy od krótkiego programu.
+
+Modulo przydaje się także przy sprawdzaniu parzystości. Jeżeli reszta z dzielenia liczby przez dwa jest zerem, liczba jest parzysta. W analizie warunków pojawiają się wartości True i False, czyli prawda i fałsz. Dwa znaki równości porównują wartości, wykrzyknik z równością oznacza różność. Znaki większy i mniejszy można połączyć ze znakiem równości, aby uwzględnić granicę. Przypomnij sobie, że pojedynczy znak równości przypisuje wartość.
+
+Instrukcja if wykonuje blok, gdy warunek jest prawdziwy. Elif oznacza kolejną możliwość, sprawdzaną wtedy, gdy poprzednie warunki nie zostały spełnione. Else to pozostały przypadek. W jednym takim łańcuchu zostanie wybrana najwyżej jedna gałąź. Dwie osobne instrukcje if to coś innego: każda zostanie sprawdzona niezależnie. Ma to znaczenie, kiedy warunki częściowo się pokrywają.
+
+Zastanów się nad zakresem wieku. Jeśli najpierw sprawdzisz, czy ktoś ma co najmniej osiemnaście lat, a dopiero później, czy ma co najmniej sześćdziesiąt pięć lat, drugi warunek w łańcuchu elif nie zadziała dla seniora. Pierwszy już był prawdziwy. Możesz zmienić kolejność lub wyraźnie określić granice przedziałów.
+
+Operatory logiczne łączą warunki. And wymaga spełnienia obu. Or wystarczy, gdy przynajmniej jeden jest prawdziwy. Not odwraca prawdę i fałsz. Jeżeli zniżka wymaga właściwego wieku i posiadania legitymacji, użyjesz and. Jeżeli wystarczy jedna z dwóch niezależnych podstaw do zniżki, użyjesz or. Nie traktuj warunków jak zdań z pominiętymi słowami. Przy porównywaniu jednej zmiennej z dwiema wartościami każdą część zapisz jawnie.
+
+Przejdź do projektu kasy biletowej. Najpierw pobierz niezbędne informacje od użytkownika. Przy wprowadzaniu wieku pamiętaj o konwersji na int. Uporządkuj warunki zgodnie z zasadami cen opisanymi w lekcji. Następnie zapisz wybraną cenę w zmiennej, a dopiero po dokonaniu decyzji wyświetl podsumowanie. Jeśli cena jest obliczana za pomocą zniżki, sprawdź kolejność działań.
+
+Testowanie programu to więcej niż jeden poprawny przykład. Wypróbuj wartości dokładnie na granicach przedziałów, tuż poniżej i tuż powyżej granicy. Sprawdź również zero i wiek ujemny. Czy program potrafi rozpoznać dane, które nie mają sensu? Zastanów się, jak dodać taki warunek przed obliczaniem ceny.
+
+Zatrzymaj nagranie i wykonaj zadania. Rysuj na kartce kolejne decyzje. Przy każdym warunku powiedz sobie, czy jest prawdziwy i która instrukcja wykona się następnie. Gdy nauczysz się śledzić przebieg programu, zrozumienie rozbudowanych warunków stanie się zdecydowanie łatwiejsze.

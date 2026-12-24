@@ -13,3 +13,5 @@ jobs:
           python-version: '3.12'
       - name: Validate files and archives
         run: python tools/validate_course.py
+      - name: Test incremental audio generation offline
+        run: python tools/test_generate_audio.py

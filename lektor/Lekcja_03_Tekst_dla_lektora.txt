@@ -1,0 +1,19 @@
+Python od zera. Lekcja trzecia. Pętle for i while.
+
+Wyobraź sobie polecenie wyświetlenia liczb od jednego do stu. Możesz napisać sto instrukcji print, ale to mało praktyczne. Pętla pozwala opisać czynność raz i wykonać ją wielokrotnie. Dziś poznasz dwa rodzaje pętli i zrozumiesz, kiedy wybrać każdy z nich.
+
+Pętla for przechodzi kolejno przez elementy pewnego zbioru danych. Funkcja range dostarcza kolejne liczby całkowite. Range z jednym argumentem, pięć, daje zero, jeden, dwa, trzy i cztery. Nie daje pięciu. Przy dwóch argumentach określamy początek i koniec, przy czym końca nie uwzględniamy. Trzeci argument pozwala wybrać krok. Range od dwóch do jedenastu z krokiem dwa daje dwa, cztery, sześć, osiem i dziesięć. Aby odliczać w dół, krok musi być ujemny.
+
+Zmienna pętli przyjmuje kolejne wartości automatycznie. Po dwukropku zaczyna się blok z wcięciem. Wszystkie instrukcje w tym bloku zostaną wykonane dla każdej wartości. Instrukcja bez wcięcia za pętlą wykona się dopiero po jej zakończeniu. Zrób próbę: umieść print w pętli i drugi print poza nią. Przewidź kolejność komunikatów i sprawdź ją.
+
+Pętla może również obliczać sumę. Potrzebujemy zmiennej zaczynającej od zera. Przy każdym obrocie dodajemy do niej następną liczbę. Śledźmy obliczanie sumy liczb od jednego do trzech. Na początku mamy zero. Po pierwszym obrocie jeden, po drugim trzy, po trzecim sześć. Jeśli zainicjalizujesz sumę wewnątrz pętli, będziesz ją za każdym razem zerować. To częsty błąd. Możesz też wewnątrz pętli używać warunku, żeby dodawać tylko wybrane liczby, na przykład parzyste.
+
+Pętla while działa tak długo, jak długo jej warunek jest prawdziwy. Jeżeli zaczynasz od licznika jeden i warunku licznik mniejszy lub równy pięć, musisz samodzielnie zwiększać licznik. Inaczej warunek może nigdy nie przestać być prawdziwy. Powstanie pętla nieskończona. Jeśli warunek od początku jest fałszywy, blok nie wykona się ani razu.
+
+Kiedy znamy liczbę powtórzeń, for i range są wygodnym wyborem. Gdy czekamy, aż wystąpi określone zdarzenie, zwykle lepiej pasuje while. Instrukcja break natychmiast kończy najbliższą pętlę. Continue pomija pozostałą część aktualnego obrotu i przechodzi do następnego. Przy while trzeba uważać, aby continue nie pominęło potrzebnej aktualizacji licznika.
+
+W projekcie stworzymy grę Zgadnij liczbę. Program ma pewną liczbę do odgadnięcia, a użytkownik wprowadza propozycje. Nie wiemy, ile dokładnie prób będzie koniecznych. Pętla while pozwala powtarzać pytanie. Każdą odpowiedź zamieniamy na liczbę, porównujemy z celem, a następnie informujemy, czy propozycja jest za mała, za duża czy poprawna. Po trafieniu kończymy grę. Spróbuj dodać licznik prób aktualizowany przy każdym zgadywaniu. Jeśli od razu trafisz, powinien wynosić jeden, a nie zero.
+
+Testuj grę świadomie. Najpierw zgadnij zbyt małą liczbę, potem zbyt dużą, a w końcu właściwą. Zobacz, czy każda gałąź działa. Następnie sprawdź przypadek trafienia za pierwszym razem. Jeśli wykonasz rozszerzenie z ograniczoną liczbą prób, przemyśl, co ma się stać po ostatniej nieudanej odpowiedzi.
+
+W ćwiczeniach zwróć uwagę na granice range i wcięcia. Nie uruchamiaj kodu z pytaniem o wynik, dopóki samodzielnie go nie przewidzisz. Wypisz wartości zmiennej pętli i pośrednie wyniki na kartce. Pętle są jednym z najważniejszych narzędzi programisty. W następnej lekcji wykorzystamy je do pracy z tekstem i kolekcjami wartości.

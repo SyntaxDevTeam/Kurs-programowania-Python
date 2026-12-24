@@ -1,0 +1,19 @@
+Python w praktyce. Poziom drugi. Lekcja czwarta, czternasta całego kursu. Dziedziczenie i polimorfizm.
+
+W bibliotece znajdują się nie tylko książki, lecz także czasopisma. Wszystkie można opisać pewnymi wspólnymi informacjami, ale każdy rodzaj ma własne szczegóły. Zamiast powielać kod, możemy wydzielić wspólne cechy do jednej klasy i rozszerzyć ją o cechy konkretnych typów.
+
+Dziedziczenie oznacza, że klasa pochodna korzysta z metod i atrybutów udostępnianych przez klasę bazową. W definicji klasy pochodnej po nazwie umieszczamy w nawiasach nazwę klasy bazowej. Z biologicznego skojarzenia nie warto wyciągać zbyt dalekich wniosków. W programowaniu najważniejsza jest odpowiedź na pytanie, czy obiekt pochodny jest szczególnym rodzajem obiektu bazowego. Książka jest pozycją biblioteczną. Biblioteka nie jest książką, tylko posiada książki.
+
+Jeżeli klasa pochodna nie definiuje własnej wersji danej metody, może odziedziczyć implementację. Gdy jednak zapisze metodę o tej samej nazwie, jej wersja będzie używana przy wywołaniu na takim obiekcie. Nazywamy to przesłonięciem metody. Możemy zachować wspólną część działania i dodać szczegóły, używając super. Super pozwala przejść do odpowiedniej implementacji w hierarchii dziedziczenia. Szczególnie często wykorzystujemy go podczas inicjalizacji. Jeżeli klasa bazowa ustawia tytuł i dostępność, klasa książki może wywołać jej init i następnie zapisać autora. Nie trzeba drugi raz kopiować zasad walidacji tytułu.
+
+Polimorfizm pozwala używać różnych obiektów przez wspólną operację. Na przykład biblioteka wyświetla opisy wszystkich swoich pozycji. Nie musi za każdym razem pytać, czy dana pozycja jest książką, czy czasopismem. Wywołuje metodę odpowiedzialną za opis, a każdy obiekt wykonuje właściwą dla siebie wersję. Książka poda autora, czasopismo może podać numer wydania. Wspólny interfejs zachowania zastępuje rosnącą listę warunków.
+
+Python pozwala również wykorzystywać polimorfizm bez bezpośredniego dziedziczenia. Jest to często określane jako duck typing. Jeśli obiekt potrafi wykonać operację, której potrzebujemy, jego dokładna klasa nie zawsze jest istotna. To nie oznacza, że każdy obiekt jest poprawny. Musi spełniać oczekiwany sposób działania. Funkcja isinstance przydaje się, kiedy rzeczywiście chcemy sprawdzić, czy obiekt należy do danego typu lub jego podklasy. Nie stosuj jednak sprawdzania typu tylko po to, by ręcznie odtworzyć zachowanie, które daje polimorfizm.
+
+Kompozycja to inna relacja. Biblioteka posiada kolekcję pozycji. Nie powinna dziedziczyć po pozycji tylko dlatego, że się nią zajmuje. Preferuj kompozycję, gdy jedna klasa ma używać innych obiektów, a nie być ich szczególnym przypadkiem.
+
+W projekcie stworzymy klasę Pozycja, która przechowuje wspólne zasady, oraz klasy Ksiazka i Czasopismo. Zachowaj property i walidację poznaną poprzednio. W każdej klasie pochodnej przechowuj tylko jej specyficzne dane i zdefiniuj odpowiedni opis. Biblioteka będzie zarządzać różnymi instancjami we wspólnej kolekcji. Main pozwoli obsługiwać program, a plik testy zweryfikuje zachowanie.
+
+Przetestuj listę zawierającą książkę i czasopismo. Wywołaj wspólną metodę opisu dla każdego obiektu w jednej pętli. Następnie wypożycz jedną pozycję i sprawdź stan drugiej. Zastanów się, co musiałoby się zmienić w bibliotece po dodaniu audiobooka. Jeżeli działają wspólne metody, często wystarczyłoby przygotowanie nowego typu pozycji.
+
+Przy zadaniach narysuj relacje między klasami. Przy dziedziczeniu zapytaj, czy obiekt jest danym rodzajem. Przy kompozycji zapytaj, czy posiada albo wykorzystuje inny obiekt. Dzięki temu łatwiej dobierzesz konstrukcję do rzeczywistego problemu.

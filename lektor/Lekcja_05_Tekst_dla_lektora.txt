@@ -1,0 +1,17 @@
+Python od zera. Lekcja piąta. Funkcje, parametry i zwracanie wartości.
+
+Dziś nauczymy się dzielić program na mniejsze części. Gdy kilkukrotnie wykonujesz to samo obliczenie, kopiowanie całego kodu szybko robi się niewygodne. Funkcja pozwala nadać zestawowi instrukcji nazwę i używać go w różnych miejscach. Jest jak narzędzie, które przygotowujesz raz, a później uruchamiasz wtedy, kiedy go potrzebujesz.
+
+Funkcję definiujemy słowem def, następnie podajemy jej nazwę i nawiasy. Po dwukropku znajduje się blok instrukcji z wcięciem. Sama definicja nie wykonuje wnętrza funkcji. Dopiero wywołanie, czyli nazwa funkcji z nawiasami, uruchamia ten blok. Spróbuj stworzyć prostą funkcję powitania. Wywołaj ją dwa razy. Każde wywołanie przechodzi przez te same instrukcje od początku.
+
+Parametr to nazwa, pod którą funkcja otrzyma przekazaną wartość. Argument to konkretna wartość przesłana podczas wywołania. Jeśli funkcja powitania ma parametr imię, raz możesz przekazać Anię, a drugi raz Tomka. Wewnątrz funkcji parametr wskaże odpowiednią wartość. Przy dwóch parametrach domyślnie znaczenie ma kolejność argumentów. Możemy jednak użyć nazw argumentów, żeby jasno wskazać, który parametr ustawiamy. Parametry z ustaloną wartością domyślną pozwalają pominąć niektóre argumenty.
+
+Bardzo ważne jest rozróżnienie print i return. Print pokazuje coś na ekranie. Return przekazuje wynik z funkcji do miejsca jej wywołania i kończy jej działanie. Załóżmy, że funkcja oblicza sumę dwóch liczb. Jeżeli tylko wypisze wynik, nie otrzymasz tej liczby do dalszych obliczeń. Funkcja bez jawnego return zwraca None, oznaczające brak określonej wartości. Jeśli użyjesz return, możesz zapisać zwróconą liczbę w zmiennej, pomnożyć ją przez dwa albo przekazać innej funkcji.
+
+Zmienne utworzone wewnątrz funkcji są zazwyczaj lokalne. Funkcja ma własny zakres nazw. Gdy jej działanie się kończy, zmienne lokalne nie są automatycznie dostępne pod tymi nazwami na zewnątrz. Zamiast polegać na przypadkowych zmiennych z całego programu, przekazuj potrzebne dane parametrami i odbieraj rezultat przez return. W ten sposób łatwiej będzie testować każdą część niezależnie.
+
+Przejdź do pierwszego projektu, przelicznika mil na kilometry. Jedna mila odpowiada około jeden przecinek sześć zero dziewięć trzy cztery cztery kilometra. Funkcja ma przyjąć liczbę mil, wykonać mnożenie i zwrócić odległość. Pobieranie danych oraz wyświetlenie wyniku pozostaw poza funkcją. Takie rozdzielenie pozwoli używać przelicznika również w pętli lub dla całej listy odległości. Przetestuj zero i jedną milę, a potem zastanów się, jak obsłużyć odległość ujemną.
+
+Drugi projekt to bezpieczny kalkulator dzielenia. Dzielnik równy zero jest niedozwolony. Najpierw sprawdź warunek, zanim wykonasz działanie. Ustal sposób zgłoszenia błędu zgodnie z przykładem w lekcji. Nie mieszaj komunikatu dla użytkownika z traktowaniem go jako liczby. Gdy funkcja może zwrócić None, kod wywołujący musi to uwzględnić, zanim użyje wyniku.
+
+Spróbuj teraz rozpisać swój własny program na trzy etapy: pobranie danych, przetworzenie ich przez funkcję oraz wyświetlenie rezultatu. Zatrzymaj nagranie i rozwiąż zadania. Przy pytaniach o wynik najpierw sprawdzaj, gdzie znajduje się wywołanie i co zwraca funkcja. Pamiętaj, że najważniejszą zaletą funkcji jest możliwość wielokrotnego wykorzystania dobrze nazwanej i sprawdzonej części programu.

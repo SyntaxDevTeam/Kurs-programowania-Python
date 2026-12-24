@@ -1,0 +1,19 @@
+Python od zera. Lekcja czwarta. Napisy i listy.
+
+Do tej pory przechowywaliśmy pojedyncze informacje. Dzisiaj zajmiemy się danymi złożonymi z wielu elementów. Tekst to uporządkowana sekwencja znaków, a lista to uporządkowana kolekcja wartości. Obie mają wiele wspólnych cech, ale różnią się możliwością modyfikacji.
+
+Wyobraź sobie napis Python. Jego pierwsza litera znajduje się pod indeksem zero, druga pod indeksem jeden. Funkcja len informuje o liczbie znaków, ale poprawne indeksy kończą się o jeden wcześniej. Indeks minus jeden wskazuje ostatni element, minus dwa przedostatni. Jeśli spróbujesz odczytać element, którego nie ma, powstanie błąd IndexError.
+
+Wycinek, czyli slicing, pozwala pobrać fragment napisu. W nawiasach kwadratowych zapisujemy początek, dwukropek i koniec. Koniec nie należy do wycinka, podobnie jak w range. W napisie Python wycinek od zera do trzech da P, y, t. Pominięcie początku oznacza start od początku napisu, pominięcie końca pozwala sięgnąć do końca. Trzeci parametr określa krok. Ujemny krok pozwala odwrócić sekwencję. Wycinek może być pusty, a granica wykraczająca poza długość napisu zostanie odpowiednio ograniczona.
+
+Metody napisów ułatwiają przetwarzanie. Lower zamienia litery na małe, upper na wielkie, strip usuwa białe znaki na brzegach, a replace zastępuje fragment tekstu innym. Napis jest niemodyfikowalny. Metoda tworzy nową wartość, więc jeśli chcesz ją zachować, musisz przypisać wynik do zmiennej. Operator in sprawdza, czy fragment występuje w napisie. Pętla for pozwala przechodzić przez kolejne znaki, na przykład policzyć wystąpienia wybranej litery.
+
+Lista jest podobna do ponumerowanych miejsc w pudełku. Tworzymy ją nawiasami kwadratowymi, oddzielając wartości przecinkami. Listę zakupów możemy rozpocząć od chleba i mleka. Append dodaje element na końcu, insert w określonym miejscu. Remove usuwa pierwsze wystąpienie podanej wartości, a pop usuwa i zwraca element według indeksu, domyślnie ostatni. Jeśli usuwanego elementu nie ma, niektóre operacje zgłoszą błąd. Przed usuwaniem można sprawdzić jego obecność operatorem in.
+
+W odróżnieniu od napisu lista jest modyfikowalna. Możesz pod określony indeks przypisać nowy element. Możesz też uporządkować listę metodą sort. Pamiętaj, że sort zmienia listę i nie zwraca posortowanej listy jako wyniku. Funkcja sorted tworzy nową uporządkowaną listę. Przetwarzając kolekcję pętlą, unikaj jednoczesnego usuwania z niej elementów, bo indeksy się przesuwają. Bezpieczniej utworzyć osobną listę wyników.
+
+Zbuduj małą listę zakupów. Dodaj pozycje, wyświetl ich liczbę i przejdź przez nie pętlą. Następnie usuń jedną i sprawdź, czy kolejność oraz liczba elementów są zgodne z oczekiwaniami.
+
+Projekt główny dotyczy odwrotnej sekwencji komplementarnej DNA. Poznajmy zasadę: adenina łączy się z tyminą, a cytozyna z guaniną. Dla każdego znaku A wybieramy T, dla T wybieramy A, dla C wybieramy G, a dla G wybieramy C. Następnie odwracamy kolejność tak otrzymanej sekwencji. Na przykład sekwencja A, G, T daje komplement T, C, A, a po odwróceniu A, C, T. Najpierw przygotuj dane, zamieniając litery na wielkie. Przejdź przez znaki i dobuduj wynik według reguł z lekcji. Zastanów się, co zrobić z nieprawidłowym znakiem. Odwrócenie wykonaj dopiero w odpowiednim etapie programu.
+
+W ćwiczeniach sprawdź tekst pusty, tekst jednoliterowy, napisy z wielkimi literami oraz listę zawierającą powtórzenia. Zanim uruchomisz przykład, przewiduj indeksy i wyniki wycinków. Dzięki temu zaczniesz traktować napis i listę nie jak tajemnicze obiekty, lecz jak wartości, których kolejne elementy potrafisz świadomie odczytywać.

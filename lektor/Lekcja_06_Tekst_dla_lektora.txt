@@ -1,0 +1,19 @@
+Python od zera. Lekcja szósta. Moduły oraz biblioteka math.
+
+Dzisiaj będziemy wykonywać obliczenia matematyczne, ale nie musisz znać na pamięć wszystkich wzorów. Poznamy moduł math, czyli zbiór gotowych narzędzi matematycznych dostępnych w standardowej bibliotece Pythona. Moduł pozwala wykorzystać istniejące funkcje zamiast za każdym razem pisać je od początku.
+
+Polecenie import math udostępnia moduł pod nazwą math. Żeby skorzystać z jego funkcji, zapisujesz nazwę modułu, kropkę i nazwę funkcji, na przykład math kropka sqrt. Możesz również zaimportować wybraną funkcję poleceniem from math import sqrt. Wtedy wywołujesz bezpośrednio sqrt. Istnieje też możliwość nadania krótszej nazwy przy użyciu as. Na początku pełna nazwa modułu jest szczególnie czytelna, ponieważ przypomina, skąd pochodzi funkcja.
+
+Math kropka pi jest przybliżoną wartością liczby pi. Nie trzeba wpisywać samodzielnie wielu cyfr. Pole koła obliczamy mnożąc pi przez kwadrat promienia, a obwód to dwa razy pi razy promień. Dla promienia trzy pole wyniesie około dwadzieścia osiem przecinek dwadzieścia siedem. Funkcja sqrt oblicza pierwiastek kwadratowy. Pierwiastek z dwudziestu pięciu to pięć. Sqrt w module math nie obsłuży ujemnej liczby jako pierwiastka w zbiorze liczb rzeczywistych, dlatego dane należy sprawdzić przed obliczeniem.
+
+Zaokrąglanie też ma kilka wersji. Round pozwala zaokrąglić liczbę, na przykład do dwóch miejsc po przecinku. Floor wybiera największą liczbę całkowitą nie większą niż podany argument, ceil najmniejszą nie mniejszą. Dla trzy przecinek siedem wyniki to odpowiednio trzy i cztery. Dla minus trzy przecinek siedem floor daje minus cztery, a ceil minus trzy. Kierunek zaokrąglenia nie zależy od tego, czy liczba jest dodatnia.
+
+Przejdźmy do trygonometrii. W trójkącie prostokątnym sinus kąta ostrego to stosunek długości przyprostokątnej leżącej naprzeciwko kąta do przeciwprostokątnej. Cosinus to stosunek przyprostokątnej przylegającej do kąta do przeciwprostokątnej. Jeśli przeciwprostokątna wynosi dziesięć, a kąt trzydzieści stopni, przyprostokątna naprzeciwko mierzy pięć. Dlaczego? Sinus trzydziestu stopni wynosi pół.
+
+Tu pojawia się szczególnie ważna pułapka. Math kropka sin i math kropka cos przyjmują kąty w radianach, nie w stopniach. Pełny obrót to trzysta sześćdziesiąt stopni, czyli dwa pi radianów. Pół obrotu to sto osiemdziesiąt stopni, czyli pi radianów. Dlatego przed obliczeniem sinusa trzydziestu stopni przelicz kąt funkcją math kropka radians. Funkcja degrees wykonuje przeliczenie w drugą stronę. Jeśli wpiszesz trzydzieści bez przeliczenia, Python potraktuje to jako trzydzieści radianów i otrzymasz zupełnie inny wynik.
+
+W projekcie stworzymy tabelę wartości sinusa i cosinusa dla kątów od jednego do osiemdziesięciu dziewięciu stopni. Użyj pętli for, pamiętając, że końcowa wartość range nie jest uwzględniana. Przy każdym obrocie przelicz stopnie na radiany, oblicz sinus i cosinus, a następnie wyświetl wartości wraz z kątem. F-string pozwoli ujednolicić wygląd kolumn. Zaokrąglij wynik dopiero w prezentacji, a niekoniecznie w samych obliczeniach. Ułamki zapisane przez komputer bywają przybliżone.
+
+W drugim miniprojekcie przygotuj kalkulator pierwiastków. Pobierz liczbę, sprawdź, czy nie jest ujemna, a dopiero później wywołaj sqrt. Testuj dla zera, dwudziestu pięciu i liczby, która nie ma całkowitego pierwiastka.
+
+Nie spiesz się z tą lekcją. Zatrzymaj nagranie, narysuj trójkąt, zaznacz kąt i nazwij odpowiednie boki. Wyjaśnij własnymi słowami, dlaczego potrzebujemy konwersji stopni na radiany. Kiedy to zrozumiesz, sama składnia Pythona będzie już tylko narzędziem do wykonania znanej operacji.

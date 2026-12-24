@@ -1,0 +1,71 @@
+name: Narracja kursu (MP3)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lektor/*.txt'
+      - 'tools/generate_audio.py'
+      - '.github/workflows/course-audio.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: course-audio
+  cancel-in-progress: false
+
+jobs:
+  narration:
+    runs-on: [self-hosted, syntaxdev-ci]
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: 'false'
+      - name: Prepare isolated Python and audio tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          venv="$(mktemp -d "$RUNNER_TEMP/narration.XXXXXXXX")"
+          uv venv --python 3.13 "$venv"
+          uv pip install --python "$venv/bin/python" edge-tts
+          if ! command -v ffmpeg >/dev/null; then
+            uv pip install --python "$venv/bin/python" imageio-ffmpeg
+            binary="$("$venv/bin/python" -c 'import imageio_ffmpeg as ff; print(ff.get_ffmpeg_exe())')"
+            ln -s "$binary" "$venv/bin/ffmpeg"
+          fi
+          export PATH="$venv/bin:$PATH"
+          python --version
+          command -v edge-tts
+          ffmpeg -version
+          echo "$venv/bin" >> "$GITHUB_PATH"
+          echo "NARRATION_VENV=$venv" >> "$GITHUB_ENV"
+      - name: Generate narration
+        id: generate
+        run: python tools/generate_audio.py --workers 3
+      - name: Commit and push successful recordings
+        if: ${{ !cancelled() && (steps.generate.outcome == 'success' || steps.generate.outcome == 'failure') }}
+        run: |
+          if [ ! -d lektor/audio ]; then exit 0; fi
+          if [ ! -f lektor/audio/manifest.json ]; then exit 0; fi
+          git add -- lektor/audio/manifest.json
+          if compgen -G "lektor/audio/*.mp3" > /dev/null; then
+            git add -- 'lektor/audio/*.mp3'
+          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update course narration MP3"
+          git push origin HEAD:main
+      - name: Clean isolated environment
+        if: ${{ always() }}
+        shell: bash
+        run: |
+          if [[ "${NARRATION_VENV:-}" == "$RUNNER_TEMP"/narration.* ]]; then
+            rm -rf -- "$NARRATION_VENV"
+          fi

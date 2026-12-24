@@ -1,0 +1,19 @@
+Python w praktyce. Poziom drugi. Lekcja pierwsza, jedenasta całego kursu. Własne moduły i organizacja projektów.
+
+Witaj na drugim poziomie. Potrafisz już tworzyć funkcje, korzystać z plików, kolekcji i obsługi wyjątków. Gdy program rośnie, coraz trudniej utrzymać go w jednym pliku. Dzisiaj podzielimy odpowiedzialności pomiędzy własne moduły.
+
+Moduł to między innymi zwykły plik Pythona, który można zaimportować. Stwórz plik o nazwie odpowiadającej wykonywanemu zadaniu i zdefiniuj w nim funkcję. W drugim pliku użyj import z nazwą modułu, bez rozszerzenia py. Funkcję wywołasz przez nazwę modułu, kropkę i nazwę funkcji. From oraz import pozwalają sprowadzić konkretną funkcję do aktualnego zakresu nazw. Alias z as przydaje się, gdy pełna nazwa jest długa albo występuje konflikt.
+
+Przy imporcie Python wykonuje kod modułu znajdujący się na najwyższym poziomie. Definicje funkcji zostają przygotowane, ale nie są automatycznie wywoływane. Jeśli jednak na końcu modułu zapiszesz zwykłe wywołanie input lub menu, uruchomi się także przy imporcie. To niepożądane, gdy moduł ma służyć wyłącznie jako biblioteka.
+
+Python udostępnia specjalną nazwę z dwoma podkreśleniami po każdej stronie słowa name. Jeżeli plik jest uruchamiany bezpośrednio, jej wartością jest specjalny napis main, również otoczony podwójnymi podkreśleniami. Przy imporcie ma nazwę modułu. Dzięki warunkowi sprawdzającemu tę wartość możemy uruchamiać funkcję main tylko wtedy, gdy plik startuje samodzielnie. W ten sposób importowanie nie rozpoczyna przypadkowo programu. Zajrzyj do przykładu w artykule, aby dokładnie zobaczyć liczbę znaków podkreślenia.
+
+Unikaj nazywania własnego pliku json, math albo csv, jeśli korzystasz ze standardowych bibliotek o tych nazwach. Python może znaleźć twój plik zamiast oczekiwanego modułu. Unikaj również importów cyklicznych. Jeśli moduł A potrzebuje B, a B jednocześnie A, inicjalizacja może się nie udać. Odpowiedzialności podziel tak, aby dane i logika były używane przez warstwę uruchomieniową, a nie odwrotnie.
+
+W projekcie przebudujemy znaną książkę kontaktów. Moduł kontakty zawiera funkcje zmieniające i wyszukujące dane. Magazyn zajmuje się zapisem i odczytem. Main obsługuje dialog z użytkownikiem. Testy będą sprawdzały funkcje niezależnie od menu. Taki podział oznacza, że zmiana formatu pliku nie wymaga przepisywania całego menu ani zasad wyszukiwania. Wyraźne nazwy funkcji pokazują, za co odpowiada każdy plik.
+
+Warto również wiedzieć, gdzie przechowywane są dane. Względna ścieżka może zależeć od aktualnego katalogu roboczego. Moduł pathlib pozwala tworzyć czytelne ścieżki. Specjalna wartość file, otoczona dwoma podkreśleniami z każdej strony, wskazuje plik modułu. Przy pomocy Path oraz parent można ustalić katalog projektu niezależnie od tego, skąd użytkownik uruchomi program. Sprawdź dokładny zapis w lekcji.
+
+Moduł testowy wykorzystuje między innymi assert. Polecenie sprawdza warunek i zgłasza AssertionError, gdy warunek jest fałszywy. To prosta metoda sprawdzania oczekiwanych wyników podczas nauki, nie zamiennik walidacji danych użytkownika. Przy testach zapisu używaj osobnych danych, aby nie naruszyć prawdziwej książki kontaktów.
+
+Zatrzymaj nagranie, rozpakuj materiały i uruchom najpierw główny plik, a potem testy. Spróbuj samodzielnie odtworzyć podział projektu. Zadaj sobie pytanie: czy moduł przechowujący dane powinien wiedzieć, jak wygląda menu? Zwykle nie. Ta zasada będzie podstawą dalszej pracy na poziomie drugim.

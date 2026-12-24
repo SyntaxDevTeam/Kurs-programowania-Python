@@ -1,0 +1,21 @@
+Python od zera. Lekcja dziewiąta. Pliki CSV i JSON.
+
+Znasz już zapis i odczyt plików tekstowych. Kiedy jednak w danych pojawiają się różne pola, przecinki, cudzysłowy i polskie znaki, samodzielny podział wierszy może być niewystarczający. Dzisiaj poznamy dwa popularne formaty danych oraz gotowe moduły standardowej biblioteki.
+
+CSV można wyobrazić sobie jako tabelę zapisaną w pliku tekstowym. Pierwszy wiersz często zawiera nazwy kolumn, na przykład imię, przedmiot i ocena, a kolejne wiersze odpowiadają rekordom. Nazwa CSV oznacza wartości rozdzielone przecinkami, ale spotyka się też inne separatory, na przykład średnik. Nie każdy plik z rozszerzeniem CSV ma identyczny układ.
+
+Moduł csv pozwala odczytywać takie dane. Funkcja reader daje kolejne wiersze w formie list elementów tekstowych. Nawet jeśli komórka wygląda na liczbę, najczęściej potrzebujesz konwersji int albo float. Writer umożliwia zapis całych wierszy metodą writerow. Przewaga nad ręcznym łączeniem za pomocą przecinków polega na poprawnym obsługiwaniu wartości, które same zawierają separator albo cudzysłów. Podczas otwierania pliku używaj kodowania UTF osiem oraz parametru newline ustawionego na pusty napis, jak pokazano w lekcji.
+
+Jeżeli tabela ma nagłówek, DictReader pozwala odczytywać wiersze jako słowniki. Zamiast pamiętać, że ocena jest trzecią kolumną, możesz odczytać ją pod kluczem odpowiadającym nagłówkowi. DictWriter działa w drugą stronę. Najpierw określasz nazwy pól i zapisujesz nagłówek, a później poszczególne rekordy. Zwróć uwagę, że nagłówek podczas dopisywania danych nie powinien pojawiać się przy każdym rekordzie.
+
+Przykład z ocenami szkolnymi pomoże zrozumieć pełną drogę danych. Otwórz plik, odczytaj kolejne wiersze, przelicz wartości ocen na liczby i dopiero wtedy oblicz średnią. Jeśli jeden wiersz zawiera pustą albo niewłaściwą wartość, nie zakładaj, że jest prawidłowy. Pusta tabela oznacza, że nie mamy ocen, a nie że średnia wynosi automatycznie zero.
+
+JSON jest tekstowym formatem danych o nieco innym charakterze. Obsługuje obiekty przypominające słowniki, tablice przypominające listy, napisy, liczby, wartości logiczne oraz null. Możemy zagnieżdżać struktury, na przykład słownik kontaktów, w którym każdy kontakt ma imię, telefon i adres. Klucze obiektów JSON to napisy. Składnia JSON nie jest dokładnie składnią Pythona, choć jest do niej podobna.
+
+Moduł json udostępnia funkcję dump, która zapisuje obiekt do otwartego pliku, oraz load, która odczytuje dane z pliku. Podobnie nazwane dumps i loads pracują bezpośrednio z napisami. Parametr indent pozwala formatować plik czytelnie, a ensure_ascii ustawione na False pozwala zachować polskie znaki w naturalnym zapisie.
+
+Jeśli plik JSON jest pusty albo brakuje w nim nawiasu, odczyt może się nie powieść. Brak pliku przy pierwszym uruchomieniu jest inną sytuacją niż uszkodzenie istniejącego zapisu. Nie nadpisuj bez namysłu pliku, którego nie udało się odczytać. Za chwilę, w kolejnej lekcji, poznamy sposoby reagowania na konkretne błędy.
+
+Projekt główny to książka kontaktów w JSON. Przy starcie odczytaj kolekcję, następnie pozwól użytkownikowi zarządzać kontaktami, a po zmianach zapisz strukturę. Miniprojekt listy produktów w CSV pokazuje drugi rodzaj zastosowania. Wybierz JSON, kiedy dane są zagnieżdżone, a CSV, gdy odpowiadają prostym wierszom i kolumnom.
+
+Przetestuj polskie znaki, przecinek w nazwie, brak rekordów oraz ponowne otwarcie zapisu. Rozwiąż zadania z artykułu. Spróbuj wyjaśnić, dlaczego samo rozdzielenie tekstu przecinkiem nie wystarcza do obsługi każdego pliku CSV. To właśnie powód, dla którego korzystamy z gotowej biblioteki.

@@ -1,0 +1,19 @@
+Python w praktyce. Poziom drugi. Lekcja piąta, piętnasta całego kursu. Dataclass i modele danych.
+
+W poprzednich lekcjach ręcznie pisaliśmy kod inicjalizacji i opisu obiektów. Gdy klasa służy głównie do przechowywania określonych danych, wiele metod ma podobną strukturę. Python pozwala uprościć taki kod dzięki dekoratorowi dataclass ze standardowego modułu dataclasses.
+
+Dekorator umieszczamy nad definicją klasy. Pola opisujemy nazwami i adnotacjami typów, na przykład nazwa jako str, cena jako float oraz ilość jako int. Dataclass na tej podstawie przygotowuje między innymi metodę inicjalizacji, czytelną reprezentację oraz porównanie wartości pól. Nie trzeba ręcznie przypisywać każdego argumentu do self. Adnotacje typów służą jednak przede wszystkim do opisu oczekiwanych danych i narzędzi sprawdzających kod. Sam Python nie odrzuci automatycznie niewłaściwego typu tylko dlatego, że przy polu znajduje się int.
+
+Porównanie dwóch obiektów dataclass znakiem podwójnej równości domyślnie porównuje pola obiektów tego samego typu. Dwa niezależne produkty o tych samych wartościach mogą więc zostać uznane za równe. Operator is sprawdza coś innego: czy obie nazwy wskazują dokładnie ten sam obiekt. Warto rozróżniać równość wartości i tożsamość obiektu.
+
+Pola mogą mieć wartości domyślne. Pola wymagane zapisujemy przed polami z wartością domyślną, aby wygenerowana metoda inicjalizacji miała poprawną kolejność argumentów. Szczególnym przypadkiem są kolekcje, takie jak lista. Jeśli każda instancja ma otrzymać osobną pustą listę, korzystamy z field i parametru default_factory ustawionego na list. Fabryka zostanie wywołana podczas tworzenia każdej instancji, zamiast współdzielić jeden modyfikowalny obiekt.
+
+Dataclass nadal jest klasą. Można definiować w niej własne metody, właściwości i zasady walidacji. Specjalna metoda post init, otoczona podwójnymi podkreśleniami, jest wywoływana po wygenerowanej inicjalizacji. W projekcie produktu możesz sprawdzić, czy nazwa nie jest pusta oraz czy cena i ilość spełniają ustalone warunki. Jeśli nie, zgłoś odpowiedni wyjątek. Walidacja zapewnia reguły, których same adnotacje typów nie gwarantują.
+
+Parametr frozen ustawiony na True blokuje zwykłe przypisania do pól po inicjalizacji. To przydatne, gdy produkt ma reprezentować konkretny, poprawny zestaw danych. Nie jest to głęboka niezmienność wszystkich obiektów wewnątrz. Jeżeli pole zawiera listę, jej zawartość nadal może zostać zmieniona. Funkcja replace pozwala utworzyć nowy obiekt na podstawie istniejącego, zmieniając wybrane pola. Dzięki temu zamiast zmieniać istniejący produkt, możesz stworzyć jego nową wersję z inną ceną.
+
+Funkcja asdict przekształca dataclass w słownik i przetwarza zagnieżdżone dataclass. Nie oznacza to, że każdy możliwy rodzaj pola jest automatycznie zapisywalny w JSON. Jeśli wartości są zgodne z formatem, wykorzystasz poznane wcześniej json dump i load. Przy odczycie zbuduj ponownie model i pozwól mu sprawdzić dane.
+
+Projekt to katalog szkolnego sklepiku. Moduł produkt reprezentuje pojedynczy produkt wraz z regułami. Katalog przechowuje kolekcję i obsługuje działania na produktach. Main odpowiada za menu, testy sprawdzają przypadki poprawne i błędne. Użyj niezmiennego modelu zgodnie z lekcją. Przy zmianie ceny zastąp odpowiedni produkt nową wersją, nie próbuj zmieniać zamrożonego atrybutu.
+
+W ćwiczeniach sprawdź tworzenie dwóch równych produktów, nieprawidłową cenę i niezależność list w dwóch instancjach. Zastanów się, kiedy dataclass upraszcza model, a kiedy potrzebujesz bardziej rozbudowanego zachowania zwykłej klasy. Nie jest to konkurencja pomiędzy narzędziami, ale wybór odpowiedniego sposobu reprezentowania danych.
