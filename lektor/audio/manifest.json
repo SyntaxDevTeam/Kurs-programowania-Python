@@ -1,0 +1,114 @@
+{
+  "Lekcja_01.mp3": {
+    "audio_sha256": "7a021fc9b93f8a4568cff6748115d79d70d98cb4af8ce54868912cf6dbfb6da5",
+    "rate": "+15%",
+    "source": "Lekcja_01_Tekst_dla_lektora.txt",
+    "source_sha256": "d530026296201e9b65669f091a625b8369ae0d332c3eaf21ded2456da1ecd0f8",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_02.mp3": {
+    "audio_sha256": "d34858e4f5556b2dfcdadefde8596d570488199d83436d1e87780a34fbc40a12",
+    "rate": "+15%",
+    "source": "Lekcja_02_Tekst_dla_lektora.txt",
+    "source_sha256": "aeb6f99e85820eda9e1b2757f7d8fa08b0a158f01078843e8bcbe17924cdc0fe",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_03.mp3": {
+    "audio_sha256": "490c9bdaee42cabcb96e99ddced3866f08b0c4f1608ca7c1eb00f10db47ae6f8",
+    "rate": "+15%",
+    "source": "Lekcja_03_Tekst_dla_lektora.txt",
+    "source_sha256": "778da65f42409f06f074ffcd230dd6cbcf9c08fde239f02a3dd9b1ebeb927767",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_04.mp3": {
+    "audio_sha256": "6051b16153f80fd6b7093e084bfa3c95d39c246b6e753dc911173d3bae1dac56",
+    "rate": "+15%",
+    "source": "Lekcja_04_Tekst_dla_lektora.txt",
+    "source_sha256": "6b5668ea86cd6a196e865fc8ab63ad52f3d74e2f5169f296d323e4fd0f88a883",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_05.mp3": {
+    "audio_sha256": "f90432cd509b2c3ed6c4be3c23578f732c0f00adf8f4f95e5d0d26b3e611e94d",
+    "rate": "+15%",
+    "source": "Lekcja_05_Tekst_dla_lektora.txt",
+    "source_sha256": "6de32f2a0007534425c20dafb3830bec7eb30e2c53be2f662535d64a7409f941",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_06.mp3": {
+    "audio_sha256": "a87e87a0e0fbdea69124aa98fa57e50c37bfc46bc974892dd92ea540c1c458a2",
+    "rate": "+15%",
+    "source": "Lekcja_06_Tekst_dla_lektora.txt",
+    "source_sha256": "6710d2894c2695829e49647b3233cb5fceabec4199b35152eae82c276a4f67a8",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_07.mp3": {
+    "audio_sha256": "df50101477bd89a49aadec586ea1f293a3408de12d8ca9bf04d0c8d11935c5b4",
+    "rate": "+15%",
+    "source": "Lekcja_07_Tekst_dla_lektora.txt",
+    "source_sha256": "0e21529683d41f5f2a81aebc6a49b6818daa5c1527086a4fb943d84aa7dbc2e3",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_08.mp3": {
+    "audio_sha256": "49dc44bc352cf50ee365f4180e9804e46038306a87a7cacaa1060aa05a818694",
+    "rate": "+15%",
+    "source": "Lekcja_08_Tekst_dla_lektora.txt",
+    "source_sha256": "05c0ed7004a2aedf04d4981051303c6d3c758e07f16a41dd908108cc2bab00c6",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_09.mp3": {
+    "audio_sha256": "70ae4b7b58891e16f460aeb1490b684321263159b397acc005fc0c7f73ee8f65",
+    "rate": "+15%",
+    "source": "Lekcja_09_Tekst_dla_lektora.txt",
+    "source_sha256": "a7d257c104b4c990785b6a8dfb090de30b83c703cd21d63b6378827b1f5a9433",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_10.mp3": {
+    "audio_sha256": "4f0d319ae7eda4eed4abd4fe093d20fdf5e46ea9f6274da7ba7ff4a9ab364e63",
+    "rate": "+15%",
+    "source": "Lekcja_10_Tekst_dla_lektora.txt",
+    "source_sha256": "d57719dbf787e0fc1460e11618d05cd4e0eab20a88c27333a59da778c3578da6",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_11.mp3": {
+    "audio_sha256": "ffba29dc8dc68447045567ba5779822c73b5cffd08bde5966184a7d2dc2b4279",
+    "rate": "+15%",
+    "source": "Lekcja_11_Tekst_dla_lektora.txt",
+    "source_sha256": "dddcda2a2eedb4949b1f8f2051b46949307cec276aadf3df65b9a3bb3080b7a8",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_12.mp3": {
+    "audio_sha256": "c30b936107795a514af3044e9d8ac47fc29e3fe38914b3f07c920dfb2ff1d7d4",
+    "rate": "+15%",
+    "source": "Lekcja_12_Tekst_dla_lektora.txt",
+    "source_sha256": "d9a7632dfba85b7862b4a5dc89e11766ce0a2637fdd14f801c716b06d71db725",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_13.mp3": {
+    "audio_sha256": "0639e32f04d0a800ecf492e8e0ed58bd2135260dcc02294e4579ba296d5ae95a",
+    "rate": "+15%",
+    "source": "Lekcja_13_Tekst_dla_lektora.txt",
+    "source_sha256": "42c6d369fdee2c6839c178db0f1827728e9c54576d7e60463719d4359e93d807",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_14.mp3": {
+    "audio_sha256": "b6093e7d4a21f5717513f19a0d1bb5d8b1fcd8a9fa86357ffa2d737febf4bf26",
+    "rate": "+15%",
+    "source": "Lekcja_14_Tekst_dla_lektora.txt",
+    "source_sha256": "ce19942036ff4dddd96322c2855fd08ef353bb8bec4aeea0513cf3d373e0a449",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_15.mp3": {
+    "audio_sha256": "12a950413349a76a2384b3fcb739d43ba4705ec618e6d3b43a38af5e460797ed",
+    "rate": "+15%",
+    "source": "Lekcja_15_Tekst_dla_lektora.txt",
+    "source_sha256": "35281e6931ffa9ffa72e646521b1f57b919b9ee3810aa6f5dd07800c399639eb",
+    "voice": "pl-PL-MarekNeural"
+  },
+  "Lekcja_16.mp3": {
+    "audio_sha256": "2259312c86877c623b5015701c68bc67734a824c923310f0359a01e46f9c222e",
+    "rate": "+15%",
+    "source": "Lekcja_16_Tekst_dla_lektora.txt",
+    "source_sha256": "efaebb465ac5c32253c329f24010faf4a974be10b47938928db5a715b5a79936",
+    "voice": "pl-PL-MarekNeural"
+  }
+}
